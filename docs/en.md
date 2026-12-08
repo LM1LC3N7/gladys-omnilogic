@@ -10,6 +10,8 @@ network.
 > controller may change the protocol. The Hayward cloud (OmniLogic app
 > account) is not used.
 
+Hayward and its logo are trademarks of Hayward Industries, Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by Hayward Industries, Inc.
+
 ## What you get
 
 One device per controller, with, for each piece of equipment its

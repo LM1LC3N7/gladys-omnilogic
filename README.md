@@ -18,6 +18,8 @@ A [Gladys Assistant](https://gladysassistant.com) external integration for
 
 User guide: [English](docs/en.md), [français](docs/fr.md).
 
+Hayward and its logo are trademarks of Hayward Industries, Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by Hayward Industries, Inc.
+
 ## Development
 
 ```bash

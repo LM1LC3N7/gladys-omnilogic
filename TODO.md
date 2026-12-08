@@ -56,6 +56,8 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- Logo/trademark (2026-12-08): logo NOT used: https://www.hayward.com/web-site-terms-conditions/ (section 12) says its graphics, logos and names are its trademarks and may not be used for any purpose beyond that Agreement; Hayward Industries, Inc. read in the footer of https://www.hayward.com/.
+
 - **Review r2 (2026-10-31)**: I1 the FIFO test of `test/store.test.js` bounds
   each /data call (2 s) and wakes a blocked reader in a `finally` (an open
   `O_WRONLY|O_NONBLOCK`, then closed) before the folder is removed: under

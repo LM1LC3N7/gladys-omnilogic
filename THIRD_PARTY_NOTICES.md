@@ -36,3 +36,7 @@ no NOTICE file.
 
 `test/kit/` holds files of gladys-testkit (Apache-2.0, the clocks used by the
 tests), unchanged. They are not part of the image.
+
+## Trademarks
+
+Hayward and its logo are trademarks of Hayward Industries, Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by Hayward Industries, Inc.

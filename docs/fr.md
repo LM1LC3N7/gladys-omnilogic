@@ -10,6 +10,8 @@ directement sur votre réseau.
 > micrologiciel du contrôleur peut changer le protocole. Le cloud Hayward
 > (compte de l'application OmniLogic) n'est pas utilisé.
 
+Hayward et son logo sont des marques de Hayward Industries, Inc. Cette intégration est non officielle, sans lien avec Hayward Industries, Inc. ni approuvée par Hayward Industries, Inc.
+
 ## Ce que vous obtenez
 
 Un appareil par contrôleur, avec, pour chaque équipement que montre sa
